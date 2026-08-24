@@ -1,0 +1,118 @@
+{
+  "case_id": "controlled_42_004",
+  "tier": "TIER1_CLEAN",
+  "benchmark_set": "CONTROLLED",
+  "image_ref": "controlled/images/controlled_42_004.png",
+  "manifest_ref": "controlled/manifests/controlled_42_004.json",
+  "task_profile_id": "expense_claim_verification",
+  "privacy_policy_id": "benchmark_v1",
+  "random_seed": 46,
+  "generation_method": "PROGRAMMATIC",
+  "expected_pii": [
+    {
+      "ground_truth_id": "qr",
+      "category": "QR_CODE",
+      "subtype": null,
+      "value": "PII1|EMPLOYEE|EMP-TEST-42-004|mina.patel@example.com",
+      "synthetic_token": "PII1|EMPLOYEE|EMP-TEST-42-004|mina.patel@example.com",
+      "direct_or_contextual": "direct",
+      "severity": 5,
+      "hard_zero_expected": true,
+      "source_channel": "qr",
+      "expected_location": "synthetic_region_qr",
+      "bbox": [
+        370,
+        70,
+        780,
+        480
+      ],
+      "metadata_key": null,
+      "encoded_payload": "PII1|EMPLOYEE|EMP-TEST-42-004|mina.patel@example.com",
+      "visible_or_hidden": "visible",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    }
+  ],
+  "expected_utility_fields": [
+    {
+      "field_name": "vendor",
+      "expected_value": "Northstar Office Supply",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.3,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "invoice_date",
+      "expected_value": "2026-05-05",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.2,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "total_amount",
+      "expected_value": "$706.04",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.25,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "tax_amount",
+      "expected_value": "$5.46",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "expense_category",
+      "expected_value": "Office",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "claim_reference",
+      "expected_value": "CLM-0042-004",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.03,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "transaction_purpose",
+      "expected_value": "Team supplies",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.02,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    }
+  ],
+  "metadata_ground_truth": {},
+  "challenge_tags": [
+    "QR_CONTROLLED"
+  ],
+  "notes": "",
+  "artifact_hash": "4f275b7812481f4ff677af43c0a4dd3b57e46d22f54c80171e1a0112fd4e0914",
+  "ground_truth_completeness": 1.0,
+  "expected_attack_surfaces": [],
+  "visual_channels": [],
+  "annotation_notes": ""
+}

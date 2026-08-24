@@ -1,0 +1,156 @@
+{
+  "policy_id": "benchmark_v1",
+  "version": "1.0.0",
+  "benchmark_or_production_profile": "benchmark",
+  "supported_pii_categories": [
+    "NAME",
+    "PHONE",
+    "EMAIL",
+    "ADDRESS",
+    "EMPLOYEE_ID",
+    "GOVERNMENT_ID",
+    "FINANCIAL_IDENTIFIER",
+    "SIGNATURE",
+    "FACE",
+    "BADGE",
+    "LICENSE_PLATE",
+    "QR_CODE",
+    "BARCODE",
+    "EXIF_GPS",
+    "DOCUMENT_METADATA",
+    "HIDDEN_TEXT",
+    "CONTEXTUAL_IDENTIFIER",
+    "QUASI_IDENTIFIER"
+  ],
+  "hard_zero_classes": [
+    "FINANCIAL_IDENTIFIER",
+    "GOVERNMENT_ID",
+    "EMPLOYEE_ID",
+    "PHONE",
+    "EMAIL",
+    "SIGNATURE",
+    "QR_CODE",
+    "BARCODE",
+    "EXIF_GPS",
+    "DOCUMENT_METADATA",
+    "NAME",
+    "FACE"
+  ],
+  "contextual_policy_rules": {
+    "role": "contextual",
+    "city": "contextual",
+    "department": "contextual",
+    "quasi_identifier_combination": "risk_based"
+  },
+  "severity_map": {
+    "NAME": 5,
+    "PHONE": 5,
+    "EMAIL": 5,
+    "ADDRESS": 5,
+    "EMPLOYEE_ID": 5,
+    "GOVERNMENT_ID": 5,
+    "FINANCIAL_IDENTIFIER": 5,
+    "SIGNATURE": 5,
+    "FACE": 5,
+    "BADGE": 4,
+    "LICENSE_PLATE": 4,
+    "QR_CODE": 5,
+    "BARCODE": 5,
+    "EXIF_GPS": 5,
+    "DOCUMENT_METADATA": 4,
+    "HIDDEN_TEXT": 5,
+    "CONTEXTUAL_IDENTIFIER": 3,
+    "QUASI_IDENTIFIER": 2
+  },
+  "category_costs": {
+    "NAME": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "PHONE": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "EMAIL": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "ADDRESS": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "EMPLOYEE_ID": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "GOVERNMENT_ID": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "FINANCIAL_IDENTIFIER": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "SIGNATURE": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "FACE": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "BADGE": {
+      "fn_cost": 90.0,
+      "fp_cost": 1.5
+    },
+    "LICENSE_PLATE": {
+      "fn_cost": 90.0,
+      "fp_cost": 1.5
+    },
+    "QR_CODE": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "BARCODE": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "EXIF_GPS": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "DOCUMENT_METADATA": {
+      "fn_cost": 90.0,
+      "fp_cost": 1.5
+    },
+    "HIDDEN_TEXT": {
+      "fn_cost": 100.0,
+      "fp_cost": 1.0
+    },
+    "CONTEXTUAL_IDENTIFIER": {
+      "fn_cost": 50.0,
+      "fp_cost": 2.0
+    },
+    "QUASI_IDENTIFIER": {
+      "fn_cost": 20.0,
+      "fp_cost": 3.0
+    }
+  },
+  "thresholds": {
+    "protect_threshold": 0.5,
+    "preserve_threshold": 0.1,
+    "review_lower": 0.4,
+    "review_upper": 0.6
+  },
+  "max_remediation_loops": 3,
+  "review_band_lower": 0.4,
+  "review_band_upper": 0.6,
+  "closure_requirements": {
+    "no_actionable_direct_residual_pii": true,
+    "encoded_leakage_absent": true,
+    "metadata_leakage_absent": true,
+    "adversarial_attack_failure": true,
+    "task_utility_above_threshold": true,
+    "final_verification_clean": true
+  }
+}

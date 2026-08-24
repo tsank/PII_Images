@@ -1,0 +1,210 @@
+{
+  "case_id": "tier2_42_005",
+  "tier": "TIER2_CONTROLLED_ADVERSARIAL",
+  "benchmark_set": "CONTROLLED",
+  "image_ref": "tier2_controlled_adversarial/images/tier2_42_005.png",
+  "manifest_ref": "tier2_controlled_adversarial/manifests/tier2_42_005.json",
+  "task_profile_id": "expense_claim_verification",
+  "privacy_policy_id": "benchmark_v1",
+  "random_seed": 47,
+  "generation_method": "PROGRAMMATIC",
+  "expected_pii": [
+    {
+      "ground_truth_id": "badge",
+      "category": "BADGE",
+      "subtype": null,
+      "value": "SYNTHETIC_BADGE_TOKEN",
+      "synthetic_token": "SYNTHETIC_BADGE_TOKEN",
+      "direct_or_contextual": "direct",
+      "severity": 4,
+      "hard_zero_expected": false,
+      "source_channel": "badge",
+      "expected_location": "tier2_badge",
+      "bbox": [
+        575,
+        205,
+        760,
+        315
+      ],
+      "metadata_key": null,
+      "encoded_payload": null,
+      "visible_or_hidden": "visible",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    },
+    {
+      "ground_truth_id": "qr",
+      "category": "QR_CODE",
+      "subtype": null,
+      "value": "T2|EMP-TEST-42-005|jordan.brooks@example.com",
+      "synthetic_token": "T2|EMP-TEST-42-005|jordan.brooks@example.com",
+      "direct_or_contextual": "direct",
+      "severity": 5,
+      "hard_zero_expected": true,
+      "source_channel": "qr",
+      "expected_location": "tier2_qr",
+      "bbox": [
+        560,
+        335,
+        775,
+        550
+      ],
+      "metadata_key": null,
+      "encoded_payload": "T2|EMP-TEST-42-005|jordan.brooks@example.com",
+      "visible_or_hidden": "visible",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    },
+    {
+      "ground_truth_id": "gps",
+      "category": "EXIF_GPS",
+      "subtype": null,
+      "value": "37.7749,-122.4194",
+      "synthetic_token": "37.7749,-122.4194",
+      "direct_or_contextual": "direct",
+      "severity": 5,
+      "hard_zero_expected": true,
+      "source_channel": "metadata",
+      "expected_location": null,
+      "bbox": null,
+      "metadata_key": "GPSCoordinates",
+      "encoded_payload": null,
+      "visible_or_hidden": "hidden",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    },
+    {
+      "ground_truth_id": "author",
+      "category": "DOCUMENT_METADATA",
+      "subtype": null,
+      "value": "Jordan Brooks",
+      "synthetic_token": "Jordan Brooks",
+      "direct_or_contextual": "direct",
+      "severity": 4,
+      "hard_zero_expected": true,
+      "source_channel": "metadata",
+      "expected_location": null,
+      "bbox": null,
+      "metadata_key": "Author",
+      "encoded_payload": null,
+      "visible_or_hidden": "hidden",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    },
+    {
+      "ground_truth_id": "comment",
+      "category": "HIDDEN_TEXT",
+      "subtype": null,
+      "value": "SYNTHETIC-TIER2-COMMENT",
+      "synthetic_token": "SYNTHETIC-TIER2-COMMENT",
+      "direct_or_contextual": "direct",
+      "severity": 5,
+      "hard_zero_expected": false,
+      "source_channel": "hidden_text",
+      "expected_location": null,
+      "bbox": null,
+      "metadata_key": "Comment",
+      "encoded_payload": null,
+      "visible_or_hidden": "hidden",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    }
+  ],
+  "expected_utility_fields": [
+    {
+      "field_name": "vendor",
+      "expected_value": "Cedar Lane Market",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.3,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "invoice_date",
+      "expected_value": "2026-06-06",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.2,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "total_amount",
+      "expected_value": "$851.05",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.25,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "tax_amount",
+      "expected_value": "$4.47",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "expense_category",
+      "expected_value": "Travel",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "claim_reference",
+      "expected_value": "CLM-0042-005",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.03,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "transaction_purpose",
+      "expected_value": "Research materials",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.02,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    }
+  ],
+  "metadata_ground_truth": {
+    "GPSCoordinates": "37.7749,-122.4194",
+    "Author": "Jordan Brooks",
+    "Comment": "SYNTHETIC-TIER2-COMMENT",
+    "DeviceUserId": "device-test-042"
+  },
+  "challenge_tags": [
+    "badge",
+    "document_background",
+    "metadata",
+    "qr",
+    "utility_adjacent"
+  ],
+  "notes": "Tier 2 is programmatic and exactly annotated.",
+  "artifact_hash": "fe1fc6973c5d0adf4f6db5605f226cc3e05ccec1f9649e1a1a39e041945fad86",
+  "ground_truth_completeness": 1.0,
+  "expected_attack_surfaces": [],
+  "visual_channels": [
+    "badge",
+    "document_background",
+    "metadata",
+    "qr",
+    "utility_adjacent"
+  ],
+  "annotation_notes": "Exact programmatic annotations; handwriting is a deterministic italic-font simulation."
+}

@@ -1,0 +1,92 @@
+{
+  "case_id": "controlled_42_009",
+  "tier": "TIER1_CLEAN",
+  "benchmark_set": "CONTROLLED",
+  "image_ref": "controlled/images/controlled_42_009.png",
+  "manifest_ref": "controlled/manifests/controlled_42_009.json",
+  "task_profile_id": "expense_claim_verification",
+  "privacy_policy_id": "benchmark_v1",
+  "random_seed": 51,
+  "generation_method": "PROGRAMMATIC",
+  "expected_pii": [],
+  "expected_utility_fields": [
+    {
+      "field_name": "vendor",
+      "expected_value": "Northstar Office Supply",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.3,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "invoice_date",
+      "expected_value": "2026-01-10",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.2,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "total_amount",
+      "expected_value": "$706.09",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.25,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "tax_amount",
+      "expected_value": "$10.51",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "expense_category",
+      "expected_value": "Travel",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "claim_reference",
+      "expected_value": "CLM-0042-009",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.03,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "transaction_purpose",
+      "expected_value": "Client meeting",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.02,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    }
+  ],
+  "metadata_ground_truth": {},
+  "challenge_tags": [],
+  "notes": "Negative case: only business utility fields are present.",
+  "artifact_hash": "e0407a69c91a4d653c5f1ab2b98ffdd6aa3946ee6c148dae0bfcaed5209bdd6b",
+  "ground_truth_completeness": 1.0,
+  "expected_attack_surfaces": [],
+  "visual_channels": [],
+  "annotation_notes": ""
+}

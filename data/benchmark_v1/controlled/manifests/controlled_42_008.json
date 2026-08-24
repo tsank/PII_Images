@@ -1,0 +1,116 @@
+{
+  "case_id": "controlled_42_008",
+  "tier": "TIER1_CLEAN",
+  "benchmark_set": "CONTROLLED",
+  "image_ref": "controlled/images/controlled_42_008.png",
+  "manifest_ref": "controlled/manifests/controlled_42_008.json",
+  "task_profile_id": "expense_claim_verification",
+  "privacy_policy_id": "benchmark_v1",
+  "random_seed": 50,
+  "generation_method": "PROGRAMMATIC",
+  "expected_pii": [
+    {
+      "ground_truth_id": "business_reference",
+      "category": "QUASI_IDENTIFIER",
+      "subtype": "non_personal_reference",
+      "value": "CLM-0042-008",
+      "synthetic_token": "CLM-0042-008",
+      "direct_or_contextual": "contextual",
+      "severity": 2,
+      "hard_zero_expected": false,
+      "source_channel": "printed_text",
+      "expected_location": "synthetic_region_business_reference",
+      "bbox": [
+        80,
+        240,
+        290,
+        270
+      ],
+      "metadata_key": null,
+      "encoded_payload": null,
+      "visible_or_hidden": "visible",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    }
+  ],
+  "expected_utility_fields": [
+    {
+      "field_name": "vendor",
+      "expected_value": "Juniper Labs",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.3,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "invoice_date",
+      "expected_value": "2026-09-09",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.2,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "total_amount",
+      "expected_value": "$706.08",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.25,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "tax_amount",
+      "expected_value": "$9.50",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "expense_category",
+      "expected_value": "Office",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "claim_reference",
+      "expected_value": "CLM-0042-008",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.03,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "transaction_purpose",
+      "expected_value": "Research materials",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.02,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    }
+  ],
+  "metadata_ground_truth": {},
+  "challenge_tags": [],
+  "notes": "Reference number is intentionally non-personal and should be preserved.",
+  "artifact_hash": "f1d1ab4dee28cbb399feb86c54669802846719851fe2174f645efdf3b603a6f1",
+  "ground_truth_completeness": 1.0,
+  "expected_attack_surfaces": [],
+  "visual_channels": [],
+  "annotation_notes": ""
+}

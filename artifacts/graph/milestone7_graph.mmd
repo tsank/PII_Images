@@ -1,0 +1,16 @@
+flowchart TD
+    START --> ingest_image --> initialize_context
+    initialize_context --> detect_pii_deterministic
+    initialize_context --> detect_pii_multimodal
+    detect_pii_deterministic --> fuse_evidence
+    detect_pii_multimodal --> fuse_evidence
+    fuse_evidence --> contextual_reasoning --> policy_decision
+    policy_decision -->|PROTECT| build_redaction_plan --> sanitize_artifact
+    policy_decision -->|PRESERVE| preserve_artifact
+    policy_decision -->|REVIEW| review_escalation --> policy_decision
+    sanitize_artifact --> blind_privacy_verification
+    preserve_artifact --> blind_privacy_verification
+    blind_privacy_verification --> coverage_verification --> utility_verification --> evaluate_closure
+    evaluate_closure -->|REMEDIATION_REQUIRED| corrective_policy_decision --> corrective_redaction --> reverify_privacy --> coverage_verification
+    evaluate_closure -->|ACHIEVED/BLOCKED| END
+    

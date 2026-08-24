@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+artifacts/evaluation/
+artifacts/cache/
+artifacts/demo/runs/
+artifacts/sanitized/
+frontend/dist/
+frontend/artifacts/
+frontend/node_modules/
+.DS_Store

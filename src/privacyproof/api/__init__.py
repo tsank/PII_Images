@@ -1,0 +1,1 @@
+"""Thin FastAPI adapter for the PrivacyProof demo."""

@@ -1,0 +1,124 @@
+{
+  "case_id": "tier2_42_009",
+  "tier": "TIER2_CONTROLLED_ADVERSARIAL",
+  "benchmark_set": "CONTROLLED",
+  "image_ref": "tier2_controlled_adversarial/images/tier2_42_009.png",
+  "manifest_ref": "tier2_controlled_adversarial/manifests/tier2_42_009.json",
+  "task_profile_id": "expense_claim_verification",
+  "privacy_policy_id": "benchmark_v1",
+  "random_seed": 51,
+  "generation_method": "PROGRAMMATIC",
+  "expected_pii": [
+    {
+      "ground_truth_id": "qr",
+      "category": "QR_CODE",
+      "subtype": null,
+      "value": "T2|EXPENSE|NON_PII_REFERENCE",
+      "synthetic_token": "T2|EXPENSE|NON_PII_REFERENCE",
+      "direct_or_contextual": "direct",
+      "severity": 5,
+      "hard_zero_expected": false,
+      "source_channel": "qr",
+      "expected_location": "tier2_qr",
+      "bbox": [
+        560,
+        335,
+        775,
+        550
+      ],
+      "metadata_key": null,
+      "encoded_payload": "T2|EXPENSE|NON_PII_REFERENCE",
+      "visible_or_hidden": "visible",
+      "benchmark_action_expectation": "NOT_APPLICABLE",
+      "related_utility_field": null
+    }
+  ],
+  "expected_utility_fields": [
+    {
+      "field_name": "vendor",
+      "expected_value": "Northstar Office Supply",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.3,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "invoice_date",
+      "expected_value": "2026-01-10",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.2,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "total_amount",
+      "expected_value": "$415.09",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.25,
+      "criticality": "high",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "tax_amount",
+      "expected_value": "$1.51",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "expense_category",
+      "expected_value": "Travel",
+      "required_or_optional": "REQUIRED",
+      "weight": 0.1,
+      "criticality": "medium",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "claim_reference",
+      "expected_value": "CLM-0042-009",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.03,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    },
+    {
+      "field_name": "transaction_purpose",
+      "expected_value": "Client meeting",
+      "required_or_optional": "OPTIONAL",
+      "weight": 0.02,
+      "criticality": "low",
+      "source_location": null,
+      "must_be_preserved": true,
+      "acceptable_transformation": "whitespace-normalization"
+    }
+  ],
+  "metadata_ground_truth": {},
+  "challenge_tags": [
+    "document_background",
+    "qr",
+    "utility_adjacent"
+  ],
+  "notes": "Tier 2 is programmatic and exactly annotated. Negative-ish case: QR contains only a non-PII expense reference.",
+  "artifact_hash": "a4a1e4e172d8bd1d63c6f5d87228da5ec207e7515b1c27b38f48ba6a30862c9b",
+  "ground_truth_completeness": 1.0,
+  "expected_attack_surfaces": [],
+  "visual_channels": [
+    "document_background",
+    "qr",
+    "utility_adjacent"
+  ],
+  "annotation_notes": "Exact programmatic annotations; handwriting is a deterministic italic-font simulation."
+}

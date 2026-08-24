@@ -1,0 +1,26 @@
+{
+  "id": "expense_claim_verification",
+  "name": "expense_claim_verification",
+  "downstream_task": "expense_claim_verification",
+  "required_fields": [
+    "vendor",
+    "invoice_date",
+    "total_amount",
+    "tax_amount",
+    "expense_category"
+  ],
+  "optional_fields": [
+    "claim_reference",
+    "transaction_purpose"
+  ],
+  "utility_weighting": {
+    "vendor": 0.3,
+    "invoice_date": 0.2,
+    "total_amount": 0.25,
+    "tax_amount": 0.1,
+    "expense_category": 0.1,
+    "claim_reference": 0.03,
+    "transaction_purpose": 0.02
+  },
+  "notes": "Benchmark defaults are configurable evaluation weights, not business facts."
+}
